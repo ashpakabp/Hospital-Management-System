@@ -1,4 +1,4 @@
-package com.hospital;
+assapackage com.hospital;
 import java.util.*;
 public class Hospital{
     private List<Patient> patients=new ArrayList<>();
