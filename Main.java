@@ -1,5 +1,5 @@
 package com.hospital;
-assa public class Main{
+public class Main{
     public static void main(String[] args){
         Hospital h=new Hospital();
         Patient p=new Patient(1,"Ashpak",25);
