@@ -1,6 +1,6 @@
 package com.hospital;
 import java.util.*;
-assa public class Hospital{
+public class Hospital{
     private List<Patient> patients=new ArrayList<>();
     private List<Doctor> doctors=new ArrayList<>();
     private List<Appointment> appointments=new ArrayList<>();
